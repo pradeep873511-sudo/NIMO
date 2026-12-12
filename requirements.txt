@@ -1,0 +1,10 @@
+google-genai
+python-dotenv
+sounddevice
+scipy
+numpy
+torch
+torchaudio
+silero-vad
+faster-whisper
+piper-tts
